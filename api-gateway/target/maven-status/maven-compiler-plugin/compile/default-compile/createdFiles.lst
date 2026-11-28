@@ -1,0 +1,4 @@
+com\stagefront\gateway\JwtGatewayFilter.class
+com\stagefront\gateway\JwtGatewayFilter$Config.class
+com\stagefront\gateway\ApiGatewayApplication.class
+com\stagefront\gateway\CorsConfig.class

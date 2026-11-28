@@ -1,0 +1,6 @@
+com\stagefront\event\EventRepository.class
+com\stagefront\event\EventController$EventInput.class
+com\stagefront\event\EventController$EventView.class
+com\stagefront\event\EventServiceApplication.class
+com\stagefront\event\Event.class
+com\stagefront\event\EventController.class
